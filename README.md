@@ -44,5 +44,5 @@
 Clone this project to your machine:
 
 ```bash
-git clone https://github.com/tanmay2612/CodeForge.git
+git@github.com:gautamkapoor1709/Code-Forge.git
 cd CodeForge
